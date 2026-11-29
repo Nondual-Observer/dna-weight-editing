@@ -1,6 +1,7 @@
 # Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) at a 32,768-Token Generation Limit
 
-> **Language / Язык:** **English** · [Русский](README_RU.md)
+> **Language / Язык:** **English** · [Русский](README_RU.md)  
+> **Preprint (`SGNE-CC v1 + v2`):** [Hexagon `2611.00955v1`](https://hexagonmath.org/abs/2611.00955v1) ([PDF](https://hexagonmath.org/pdf/2611.00955v1)) · **Zenodo:** [DOI `10.5281/zenodo.24235218`](https://doi.org/10.5281/zenodo.24235218)
 
 Qwen3.5-0.8B is a hybrid language model with 752M text parameters, 18 recurrent GatedDeltaNet layers, and 6 attention layers. In the evaluated BF16 runs, it often leaves its reasoning unfinished at the generation limit of 32,768 new tokens. In MIT CSAIL's [*Sparks of Weight-Space Programming*](https://rikiyat.github.io/blog/weight-space-programming/) (Takehi, Teoh, Zhang, Khattab, 2026; run logs: [RikiyaT/lm_understand-logs](https://github.com/RikiyaT/lm_understand-logs)), the training-free MIT-p50c weight edit raises MATH-500 accuracy from 7.9% to 48.1%, averaged across four vLLM runs under model-card settings with temperature 0.6 and a presence penalty of 1.5 for tokens already used. The base model reaches the length limit in 93.0% of generations in that reference. **Does the reduction in looping persist without random token sampling and a presence penalty? What differences in weight geometry accompany the change in behavior?**
 
@@ -256,6 +257,7 @@ Comparing these fixed weight edits across the complete 5 × 2 matrix shows that 
 This work was done by Igor M. Zhuk ([ORCID 0009-0003-1670-8388](https://orcid.org/0009-0003-1670-8388)) in collaboration with AI—both on the research itself and on the code, figures, and text. The author takes full responsibility for all claims, and every number can be verified locally from the open `.npz` patch, 38 trace files, and CPU scripts (52 files under SHA-256).
 
 * **Ready-to-run BF16 checkpoint (Hugging Face):** [`Nondual-Observer/Qwen3.5-0.8B-SGNE-CC`](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC)
+* **Combined Preprint (`SGNE-CC v1 + v2`):** [Hexagon `2611.00955v1`](https://hexagonmath.org/abs/2611.00955v1) ([PDF](https://hexagonmath.org/pdf/2611.00955v1))
 * **Archival Zenodo Deposit:** [DOI: `10.5281/zenodo.24235218`](https://doi.org/10.5281/zenodo.24235218)
 * **Theoretical Framework (`DOT`):** *Distinction Observable Theory (`DOT`)* ([GitHub: `Nondual-Observer/DOTheory`](https://github.com/Nondual-Observer/DOTheory) · [Zenodo Concept DOI: `10.5281/zenodo.23481643`](https://doi.org/10.5281/zenodo.23481643))
 
