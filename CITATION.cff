@@ -10,6 +10,13 @@ version: "1.0.0"
 date-released: "2026-11-15"
 doi: "10.5281/zenodo.24235218"
 url: "https://doi.org/10.5281/zenodo.24235218"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24235218"
+    description: "Zenodo archival deposit"
+  - type: url
+    value: "https://hexagonmath.org/abs/2611.00955v1"
+    description: "Hexagon preprint (hexagon:2611.00955v1, SGNE-CC v1 + v2)"
 repository-code: "https://github.com/Nondual-Observer/dna-weight-editing"
 license: "Apache-2.0"
 keywords:
