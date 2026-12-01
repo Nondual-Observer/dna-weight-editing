@@ -259,7 +259,7 @@ Qwen3.5-0.8B — гибридная модель с 752 млн параметр�
 * **Готовый чекпоинт BF16 (Hugging Face):** [`Nondual-Observer/Qwen3.5-0.8B-SGNE-CC`](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC)
 * **Объединённый препринт (`SGNE-CC v1 + v2`):** [Hexagon `2611.00955v1`](https://hexagonmath.org/abs/2611.00955v1) ([PDF](https://hexagonmath.org/pdf/2611.00955v1))
 * **Архив на Zenodo:** [DOI: `10.5281/zenodo.24235218`](https://doi.org/10.5281/zenodo.24235218)
-* **Теоретическая основа (ТНР):** *Теория Наблюдаемого Различения (ТНР)* ([GitHub: `Nondual-Observer/DOTheory`](https://github.com/Nondual-Observer/DOTheory/blob/main/README_RU.md) · [Zenodo Concept DOI: `10.5281/zenodo.23481643`](https://doi.org/10.5281/zenodo.23481643))
+* **Теоретическая основа (ТНР):** *Теория Наблюдаемого Различения (ТНР)* ([Hexagon Part I: `2612.00140v1`](https://hexagonmath.org/abs/2612.00140v1) ([PDF](https://hexagonmath.org/pdf/2612.00140v1)) · [Part II: `2612.00141v1`](https://hexagonmath.org/abs/2612.00141v1) ([PDF](https://hexagonmath.org/pdf/2612.00141v1)) · [GitHub: `Nondual-Observer/DOTheory`](https://github.com/Nondual-Observer/DOTheory/blob/main/README_RU.md) · [DOI: `10.5281/zenodo.23481643`](https://doi.org/10.5281/zenodo.23481643))
 
 ---
 

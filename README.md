@@ -259,7 +259,7 @@ This work was done by Igor M. Zhuk ([ORCID 0009-0003-1670-8388](https://orcid.or
 * **Ready-to-run BF16 checkpoint (Hugging Face):** [`Nondual-Observer/Qwen3.5-0.8B-SGNE-CC`](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC)
 * **Combined Preprint (`SGNE-CC v1 + v2`):** [Hexagon `2611.00955v1`](https://hexagonmath.org/abs/2611.00955v1) ([PDF](https://hexagonmath.org/pdf/2611.00955v1))
 * **Archival Zenodo Deposit:** [DOI: `10.5281/zenodo.24235218`](https://doi.org/10.5281/zenodo.24235218)
-* **Theoretical Framework (`DOT`):** *Distinction Observable Theory (`DOT`)* ([GitHub: `Nondual-Observer/DOTheory`](https://github.com/Nondual-Observer/DOTheory) · [Zenodo Concept DOI: `10.5281/zenodo.23481643`](https://doi.org/10.5281/zenodo.23481643))
+* **Theoretical Framework (`DOT`):** *Distinction Observable Theory (`DOT`)* ([Hexagon Part I: `2612.00140v1`](https://hexagonmath.org/abs/2612.00140v1) ([PDF](https://hexagonmath.org/pdf/2612.00140v1)) · [Part II: `2612.00141v1`](https://hexagonmath.org/abs/2612.00141v1) ([PDF](https://hexagonmath.org/pdf/2612.00141v1)) · [GitHub: `Nondual-Observer/DOTheory`](https://github.com/Nondual-Observer/DOTheory) · [DOI: `10.5281/zenodo.23481643`](https://doi.org/10.5281/zenodo.23481643))
 
 ---
 
